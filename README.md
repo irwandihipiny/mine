@@ -102,7 +102,7 @@ I worked on modeling activities as a record of fixated visual landmarks, i.e., G
 | Peter M., MSc       | Facial Expression Synthesis using Kernel Approach | Co-sup w/ AP Dr Jacey-Lynn Minoi |
 | Joseph S., PhD      | Iban's Plaited Mat Motifs Recognition using Invariant Image Features | <a href="https://ir.unimas.my/id/eprint/45964/">Thesis</a>, Now at MOH Malaysia|
 | Zakry K.A., MSc     | Deep Learning Model with Attention Mechanism for Biometric re-ID of Green Sea Turtles in Long-term Tracking Scenario | <a href="https://ir.unimas.my/id/eprint/46057/">Thesis</a>, Now at PPPU, UNIMAS |
-| Leghari I., PhD | Artificial Intelligence Approaches for Identification and Evaluation of Intellectual Disabled Down Syndrome People of Pakistan: A Model Based Study | Passed viva voce - 12-month correction, Co-sup w/ AP Dr Hamimah Ujir |
+| Leghari I., PhD | Artificial Intelligence Approaches for Identification and Evaluation of Intellectual Disabled Down Syndrome People of Pakistan: A Model Based Study | Graduated, Co-sup w/ AP Dr Hamimah Ujir |
 | Soria M.S., MSc     | Contrast-enchanced Instance Segmentation Pipeline of Green Sea Turtle Carapaces in Low-light Imagery using CLAHE and Mask R-CNN | Passed viva voce - 6-month correction |
 
 ***
