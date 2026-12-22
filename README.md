@@ -2,7 +2,7 @@ My research interests are (but not limited to) Computer vision, Pattern recognit
 
 My full <a href="https://canva.link/gltiqttdwgjkqj1">CV</a>.
 
-> Interested in pursuing an MSc or a PhD? Drop me an email at irwandi at icats dot edu dot my
+> Interested in pursuing an MSc or a PhD? Drop me an email at irwandi at tahotech dot edu dot my
 
 ***
 
