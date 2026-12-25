@@ -89,9 +89,7 @@ I worked on modeling activities as a record of fixated visual landmarks, i.e., G
 
 | Name, Lvl           | Thesis title                                                                     | Remarks                                  |
 |:--------------------|:---------------------------------------------------------------------------------|:-----------------------------------------|
-| Khazsrulhazsmie M., PhD | Predictive Analytics In Sijil Peperiksaan Malaysia (SPM): Data Mining Approach For Support And Identify At-Risk Student In Layak Sijil SPM | Sept 2025 - Now, Co-sup w/ Prof Dr Johari Abdullah |
-| Ohueri E., MSc | A User-Centred UI/UX Framework for Improving the Mobile Health Application Experience Among Elderly Users in Malaysia | Sept 2025 - Now |
-
+Null
 ***
 
 ### Graduated
